@@ -1,0 +1,17 @@
+{
+  "name": "wi-embedded-build",
+  "private": true,
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "prettier": "3.5.3",
+    "emmet": "2.4.11",
+    "esbuild-wasm": "0.25.5",
+    "web-tree-sitter": "0.25.10",
+    "@cursorless/tree-sitter-wasms": "0.14.0",
+    "postman-runtime": "7.57.0",
+    "postman-collection": "5.3.1",
+    "postman-sandbox": "6.9.0",
+    "browserify": "17.0.1"
+  }
+}

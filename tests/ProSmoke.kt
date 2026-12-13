@@ -1,0 +1,21 @@
+package com.uuoxz.webinspector
+fun main(){var n=0;fun verify(ok:Boolean){check(ok){"Case ${n+1} failed"};n++}
+verify(ProCore.expand("https://{{host}}/{{path}}",mapOf("host" to "example.org","path" to "a"))=="https://example.org/a")
+verify(runCatching{ProCore.expand("{{missing}}",emptyMap())}.isFailure)
+verify(ProCore.environment("# hello\na=1\nb=2=3")["b"]=="2=3")
+verify(ProCore.basic("user","pass")=="Basic dXNlcjpwYXNz")
+verify(ProCore.replace("a1 b2","[0-9]","X",true)=="aX bX")
+verify(ProCore.replace("a.b",".","!",false)=="a!b")
+verify(ProCore.matches("aa aa","aa",false)==2)
+verify(ProCore.suggestions("fun","JS").contains("function"))
+verify(ProCore.emmet("div#x.a.b*2")=="<div id=\"x\" class=\"a b\"></div>\n<div id=\"x\" class=\"a b\"></div>")
+verify(ProCore.emmet("img.hero")=="<img class=\"hero\">")
+verify(runCatching{ProCore.emmet("div*51")}.isFailure)
+verify(ProCore.checks(200,100,"ok",200,150,"ok").all{it.passed})
+verify(ProCore.checks(404,300,"error",200,100,"ok").none{it.passed})
+val p=ProCore.SseParser();verify(p.line(": comment")==null);verify(p.line("id: 5")==null);p.line("event: update");p.line("data: one");p.line("data: two");verify(p.line("")==ProCore.Event("update","one\ntwo","5"));p.line("data: next");verify(p.line("")==ProCore.Event("message","next","5"));verify(p.line("")==null)
+val w=ProCore.Waterfall();w.start("a","https://example.org","GET",1.0);w.response("a",200);w.finish("a",1.5);verify(w.rows().single().status==200&&w.rows().single().end==1.5);w.finish("a",.5,true);verify(w.rows().single().end==1.0&&w.rows().single().failed);repeat(305){w.start("$it","u","GET",0.0)};verify(w.rows().size==300);w.clear();verify(w.rows().isEmpty())
+verify(ProCore.safeFileName("a.json")=="a.json");verify(runCatching{ProCore.safeFileName("../x")}.isFailure)
+verify(ScriptEngine.run("HTTP.get('https://example.org').status;","",bridge={op,args->check(op=="get"&&args.single()=="https://example.org");"{\"status\":200}"})=="200")
+verify(ScriptEngine.run("typeof HTTP;","")=="undefined")
+println("Pro smoke: $n/$n passed")}

@@ -1,0 +1,23 @@
+name: Verify public plugin catalogue
+on:
+  push:
+    paths: ['plugin-store/**', '.github/workflows/plugin-catalogue.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate immutable catalogue
+        env:
+          REPOSITORY: ${{ github.repository }}
+          REVISION: ${{ github.sha }}
+        run: python3 plugin-store/generate-index.py "$REPOSITORY" --ref "$REVISION"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-plugin-catalogue
+          path: plugin-store/index.json
+          if-no-files-found: error
+      - run: echo 'Publish the generated index to a public raw GitHub path; plugin scripts point at the immutable commit.'

@@ -1,0 +1,1 @@
+function sorted(x){if(Array.isArray(x))return x.map(sorted);if(x!==null&&typeof x==='object'){var y=Object.create(null);Object.keys(x).sort().forEach(function(k){y[k]=sorted(x[k]);});return y;}return x;} print(JSON.stringify(sorted(JSON.parse(input)),null,2));

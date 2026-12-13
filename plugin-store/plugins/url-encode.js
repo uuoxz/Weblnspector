@@ -1,0 +1,1 @@
+print(encodeURIComponent(input));

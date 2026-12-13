@@ -1,0 +1,9 @@
+PASS CDP page discovery
+Traceback (most recent call last):
+  File "/mnt/data/wi07/WebInspector/tests/cdp-smoke.py", line 96, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/wi07/WebInspector/tests/cdp-smoke.py", line 64, in main
+    else:raise RuntimeError('Fixture did not load: '+str(c.evaluate('JSON.stringify({url:location.href,origin:location.origin,title:document.title,text:document.body?.innerText})')))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Fixture did not load: {"url":"chrome-error://chromewebdata/","origin":"null","title":"127.0.0.1","text":"127.0.0.1 is blocked\n\nYour organization doesn’t allow you to view this site"}

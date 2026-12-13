@@ -1,0 +1,7 @@
+PASS absent workspace
+PASS roundtrip UTF-8
+PASS atomic replacement
+PASS invalid filenames rejected
+PASS invalid active rejected
+PASS truncated file rejected
+6/6 workspace checks passed

@@ -1,0 +1,59 @@
+== smoke.sh ==
+app/src/main/java/com/uuoxz/webinspector/HttpEngine.kt:64:40: warning: 'constructor URL(URL!, String!)' is deprecated. Deprecated in Java
+                    val next=normalize(URL(url,loc).toString());require(!(url.protocol=="https"&&next.protocol=="http")){"HTTPS ? HTTP redirect blocked"}
+                                       ^
+HTTP smoke: 19/19 passed
+== smoke-palette.sh ==
+Palette input: 12/12 passed
+Studio smoke: 19/19 passed
+Pro smoke: 26/26 passed
+PASS initial state
+PASS start snapshot
+PASS ordered chunks
+PASS finish flushes
+PASS reject append after finish
+PASS replace old capture
+PASS exact limit
+PASS overflow removes partial
+PASS abort removes partial
+PASS abort idempotent
+10/10 capture tests passed
+Code Pro checks: 10/10 passed (including reverse mapping)
+tests/UltimateSmoke.kt:18:42: warning: 'constructor URL(String!)' is deprecated. Deprecated in Java
+OAuthLoopback().use{server->val t=thread{URL(server.redirect+"?code=fixture&state="+server.state).readText()};checkIt("live loopback OAuth callback",server.awaitCode(3000)=="fixture");t.join()}
+                                         ^
+PASS RFC 7636 challenge
+PASS random unique
+PASS form encoding
+PASS callback decode
+PASS state rejection
+PASS duplicate rejection
+PASS HTTPS only
+PASS auth URL
+PASS secret headers excluded
+PASS assertions
+PASS negative checks
+PASS safe name
+PASS SHA-256
+PASS live loopback OAuth callback
+Ultimate core: 14/14
+PASS unauthorized blocked
+PASS browser origin blocked
+PASS unknown action blocked
+PASS invalid audit scheme blocked
+PASS invalid language blocked
+SKIP real Tree-sitter grammars not installed
+SKIP Prettier not installed
+SKIP Emmet not installed
+5/5 bridge checks passed
+PASS CDP page discovery
+SKIP IndexedDB and ServiceWorker (requires HTTP fixture)
+PASS Performance metrics
+PASS CPU profile
+PASS Trace stream
+SKIP Fetch interception (requires HTTP fixture)
+PASS Debugger breakpoint/pause/resume
+PASS Heap usage / DOM counters
+PASS Allocation profile
+PASS Heap snapshot chunk stream
+8/8 local Chromium protocol checks passed

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="228" viewBox="0 0 760 228" role="img"><title>WebInspector v0.26.0 — Android DevTools</title>
+      <defs><clipPath id="hero"><rect width="760" height="228" rx="36"/></clipPath></defs>
+      <g clip-path="url(#hero)"><rect width="760" height="228" fill="#211D35"/>
+      <circle cx="704" cy="31" r="126" fill="#393054"/><circle cx="690" cy="218" r="116" fill="#4B4268"/>
+      <path d="M630 40 Q657 15 685 40 L727 82 Q752 109 727 135 L685 177 Q657 204 630 177 L588 135 Q562 109 588 82Z" fill="#D0BCFF"/>
+      <path d="m637 83-24 25 24 25m41-50 24 25-24 25m-10-55-22 59" fill="none" stroke="#381E72" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="568" cy="41" r="11" fill="#EFB8C8"/><circle cx="737" cy="181" r="13" fill="#CCC2DC"/>
+      <g font-family="system-ui,Arial,sans-serif"><rect x="32" y="26" width="116" height="30" rx="15" fill="#D0BCFF"/>
+      <text x="90" y="46" text-anchor="middle" font-size="15" font-weight="600" fill="#381E72">v0.26.0</text>
+      <text x="30" y="116" fill="#F4EFFC" font-size="55" font-weight="700" letter-spacing="-2">WebInspector</text>
+      <text x="33" y="151" fill="#DED5F0" font-size="21">Native Android developer toolkit</text>
+      <text x="33" y="185" fill="#D0BCFF" font-size="15">DEVTOOLS  ·  API  ·  CODE  ·  PLUGINS</text></g></g></svg>

@@ -1,0 +1,18 @@
+tests/UltimateSmoke.kt:18:42: warning: 'constructor URL(String!)' is deprecated. Deprecated in Java
+OAuthLoopback().use{server->val t=thread{URL(server.redirect+"?code=fixture&state="+server.state).readText()};checkIt("live loopback OAuth callback",server.awaitCode(3000)=="fixture");t.join()}
+                                         ^
+PASS RFC 7636 challenge
+PASS random unique
+PASS form encoding
+PASS callback decode
+PASS state rejection
+PASS duplicate rejection
+PASS HTTPS only
+PASS auth URL
+PASS secret headers excluded
+PASS assertions
+PASS negative checks
+PASS safe name
+PASS SHA-256
+PASS live loopback OAuth callback
+Ultimate core: 14/14

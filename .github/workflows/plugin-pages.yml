@@ -1,0 +1,41 @@
+name: Publish Plugin Store
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['plugin-store/**', '.github/workflows/plugin-pages.yml']
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: plugin-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Build catalog from this exact revision
+        env:
+          REPOSITORY: ${{ github.repository }}
+          REVISION: ${{ github.sha }}
+          PLUGIN_SIGNING_KEY_B64: ${{ secrets.PLUGIN_SIGNING_KEY_B64 }}
+        run: |
+          if [ -n "$PLUGIN_SIGNING_KEY_B64" ]; then
+            umask 077
+            printf '%s' "$PLUGIN_SIGNING_KEY_B64" | base64 -d > "$RUNNER_TEMP/plugin-signing-key.pem"
+            export WI_PLUGIN_SIGNING_KEY="$RUNNER_TEMP/plugin-signing-key.pem"
+          fi
+          python3 plugin-store/generate-index.py "$REPOSITORY" --ref "$REVISION"
+          python3 plugin-store/render-pages.py pages
+          rm -f "$RUNNER_TEMP/plugin-signing-key.pem"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: pages
+      - uses: actions/deploy-pages@v4
+        id: deployment

@@ -1,0 +1,160 @@
+{
+  "format": 2,
+  "generatedFrom": "main",
+  "plugins": [
+    {
+      "name": "clock.js",
+      "title": "Clock",
+      "title_ru": "Часы",
+      "description": "Formats the current date/time without network or file access.",
+      "description_ru": "Форматирует текущие дату и время без доступа к сети и файлам.",
+      "version": "1.0.0",
+      "category": "utilities",
+      "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/clock.js",
+      "sha256": "0df0dcac35a0c8e0c13bf2accebe637c7dc06cd6c96fed52e85c12a2d96da67a",
+      "permissions": [],
+      "changelog": [
+        "1.0.0 — initial public release"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/clock.js",
+          "sha256": "0df0dcac35a0c8e0c13bf2accebe637c7dc06cd6c96fed52e85c12a2d96da67a"
+        }
+      ]
+    },
+    {
+      "name": "json-pretty.js",
+      "title": "JSON Pretty",
+      "title_ru": "JSON Форматирование",
+      "description": "Pretty-prints JSON input.",
+      "description_ru": "Форматирует JSON с отступами.",
+      "version": "1.0.0",
+      "category": "json",
+      "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/json-pretty.js",
+      "sha256": "eb27d4ca84b29e6a52f5369db427a81018542f4e699506b705a7b0a96b70a956",
+      "permissions": [],
+      "changelog": [
+        "1.0.0 — initial public release"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/json-pretty.js",
+          "sha256": "eb27d4ca84b29e6a52f5369db427a81018542f4e699506b705a7b0a96b70a956"
+        }
+      ]
+    },
+    {
+      "name": "json-sort.js",
+      "title": "JSON Sort",
+      "title_ru": "JSON Сортировка",
+      "description": "Sorts top-level JSON object keys.",
+      "description_ru": "Сортирует ключи JSON-объекта.",
+      "version": "1.0.0",
+      "category": "json",
+      "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/json-sort.js",
+      "sha256": "964dd9349bc9251bae238651358ef754157e8ef100ba30df0afc5d04d452ea27",
+      "permissions": [],
+      "changelog": [
+        "1.0.0 — initial public release"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/json-sort.js",
+          "sha256": "964dd9349bc9251bae238651358ef754157e8ef100ba30df0afc5d04d452ea27"
+        }
+      ]
+    },
+    {
+      "name": "sort-lines.js",
+      "title": "Sort Lines",
+      "title_ru": "Сортировка строк",
+      "description": "Sorts text lines.",
+      "description_ru": "Сортирует строки текста.",
+      "version": "1.0.0",
+      "category": "text",
+      "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/sort-lines.js",
+      "sha256": "2d2a5846a1b0bc5b5649d14be841518226f1ceb2f30b5ea88ba210d46ebc198a",
+      "permissions": [],
+      "changelog": [
+        "1.0.0 — initial public release"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/sort-lines.js",
+          "sha256": "2d2a5846a1b0bc5b5649d14be841518226f1ceb2f30b5ea88ba210d46ebc198a"
+        }
+      ]
+    },
+    {
+      "name": "text-stats.js",
+      "title": "Text Stats",
+      "title_ru": "Статистика текста",
+      "description": "Counts characters, words and lines.",
+      "description_ru": "Считает символы, слова и строки.",
+      "version": "1.0.0",
+      "category": "text",
+      "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/text-stats.js",
+      "sha256": "c1a5022c481b96e725266a0b3dcab3a0585132e7c0b0a349d07c8c5e466c2942",
+      "permissions": [],
+      "changelog": [
+        "1.0.0 — initial public release"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/text-stats.js",
+          "sha256": "c1a5022c481b96e725266a0b3dcab3a0585132e7c0b0a349d07c8c5e466c2942"
+        }
+      ]
+    },
+    {
+      "name": "unique-lines.js",
+      "title": "Unique Lines",
+      "title_ru": "Уникальные строки",
+      "description": "Removes duplicate text lines.",
+      "description_ru": "Удаляет повторяющиеся строки.",
+      "version": "1.0.0",
+      "category": "text",
+      "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/unique-lines.js",
+      "sha256": "fa4908b170a7156aa26792a6fba5baad18d77b6960e73dbbd519d0a2ad3c65c9",
+      "permissions": [],
+      "changelog": [
+        "1.0.0 — initial public release"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/unique-lines.js",
+          "sha256": "fa4908b170a7156aa26792a6fba5baad18d77b6960e73dbbd519d0a2ad3c65c9"
+        }
+      ]
+    },
+    {
+      "name": "url-encode.js",
+      "title": "URL Encode",
+      "title_ru": "URL Кодирование",
+      "description": "Percent-encodes text for URLs.",
+      "description_ru": "Кодирует текст для URL.",
+      "version": "1.0.0",
+      "category": "web",
+      "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/url-encode.js",
+      "sha256": "7c43354a6c992184820b565461dadec38d35c37ae2dd6a533ee3cf7392483bf4",
+      "permissions": [],
+      "changelog": [
+        "1.0.0 — initial public release"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "https://raw.githubusercontent.com/uuoxz/WebInspector/main/plugin-store/plugins/url-encode.js",
+          "sha256": "7c43354a6c992184820b565461dadec38d35c37ae2dd6a533ee3cf7392483bf4"
+        }
+      ]
+    }
+  ]
+}

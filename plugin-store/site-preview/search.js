@@ -1,0 +1,1 @@
+const q=document.querySelector('#search'),c=document.querySelector('#category');function f(){const s=q.value.trim().toLowerCase(),k=c.value;document.querySelectorAll('article').forEach(x=>x.hidden=!(x.dataset.search.includes(s)&&(!k||x.dataset.category===k)));}q.addEventListener('input',f);c.addEventListener('change',f);

@@ -1,0 +1,5 @@
+PASS chain retained
+PASS diamond shared object
+PASS cycle and unreachable
+PASS invalid target
+4/4 dominator checks passed
