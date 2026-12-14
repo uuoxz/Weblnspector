@@ -1,77 +1,150 @@
-<p align="center">
-  <img src="docs/release-ui/hero.svg" width="760" alt="WebInspector — Android DevTools">
-</p>
+# WebInspector for Android
 
-<p align="center">
-<a href="https://github.com/uuoxz/WebInspector-release/releases/download/v0.26.0/WebInspector.apk"><img src="docs/release-ui/apk.svg" width="320" alt="Download APK / Скачать APK"></a> &nbsp; <a href="https://github.com/uuoxz/WebInspector-release/releases/download/v0.26.0/WebInspector.zip"><img src="docs/release-ui/source.svg" width="320" alt="Source ZIP / Скачать исходники"></a>
-</p>
+![Material 3](https://img.shields.io/badge/Material_3-Expressive-D0BCFF?style=flat-square&logo=materialdesign)
+![Compose](https://img.shields.io/badge/Jetpack-Compose-A8C7FA?style=flat-square&logo=jetpackcompose)
+![Kotlin](https://img.shields.io/badge/Kotlin-D0BCFF?style=flat-square&logo=kotlin)
+![Android](https://img.shields.io/badge/Android-8.0%2B-C4E8B4?style=flat-square&logo=android)
 
-![Android](https://img.shields.io/badge/Android-API%2026%2B-6750A4?style=flat-square) [![License](https://img.shields.io/badge/License-MIT-625B71?style=flat-square)](LICENSE)
+## English
 
-Native Android developer toolkit for web debugging, API testing, code and plugins.
+WebInspector is an open-source Android application for web debugging, API testing and code development.
 
-Нативный Android-инструментарий для веб-отладки, тестирования API, кода и плагинов.
+### Features
 
-[Latest release / Последний релиз](https://github.com/uuoxz/WebInspector-release/releases/latest) · [SHA-256](https://github.com/uuoxz/WebInspector-release/releases/download/v0.26.0/SHA256SUMS.txt) · [Report an issue / Сообщить о проблеме](https://github.com/uuoxz/WebInspector-release/issues/new)
-
-## Toolkit / Инструменты
-
-<details>
-<summary><b>DevTools & Network / Отладка и сеть</b></summary>
-
-- Chrome DevTools Protocol
-- HTTP, HAR and network inspection — HTTP, HAR и анализ сети
-- HTTP/3 diagnostics — Диагностика HTTP/3
-- Lighthouse integration — Интеграция Lighthouse
-
-</details>
-
-<details>
-<summary><b>API Studio / API-инструменты</b></summary>
-
-- Postman collections and scripts — Коллекции и скрипты Postman
-- Original Postman SDK integration — Интеграция оригинального Postman SDK
-
-</details>
-
-<details>
-<summary><b>Code Studio / Редактор кода</b></summary>
-
-- JS/TS editor and language tools — Редактор JS/TS и языковые инструменты
-- Prettier, Emmet, Tree-sitter integration — Prettier, Emmet, Tree-sitter — интеграция
-
-</details>
-
-<details>
-<summary><b>Workspace / Рабочее пространство</b></summary>
-
-- JavaScript plugins and signed updates — JavaScript-плагины и подписанные обновления
-- Offline archives and encrypted backups — Офлайн-архивы и шифрованные копии
-- Material 3 Expressive / Jetpack Compose
-- Optional Shizuku diagnostics — Опциональная диагностика Shizuku
-- English and Russian UI resources — Ресурсы интерфейса EN/RU
-
-</details>
-
-<details>
-<summary><b>Installation / Установка</b></summary>
-
-1. [Download APK / Скачать APK](https://github.com/uuoxz/WebInspector-release/releases/download/v0.26.0/WebInspector.apk).
-2. Allow installation from your file manager if Android prompts. / При запросе Android разреши установку из файлового менеджера.
-3. Open WebInspector. / Открой WebInspector.
-
-APK is debug-signed. / APK подписан отладочным ключом.
-
-</details>
-
-<details>
-<summary><b>Source & documentation / Исходники и документация</b></summary>
-
-[Build / Сборка](BUILDING.md) · [License / Лицензия](LICENSE) · [Changelog / Изменения](CHANGELOG.md) · [Plugin API](plugin-store/PLUGIN-API.md) · [Technical notes / Технические заметки](STABLE-RELEASE-CANDIDATE.md)
-
-</details>
+- Native Kotlin and Jetpack Compose interface.
+- Material 3 Expressive components and animations.
+- Chrome DevTools Protocol integration.
+- Network inspection and HTTP requests.
+- HAR import, export and replay.
+- Postman collections and script execution.
+- JavaScript and TypeScript editor.
+- Multi-file language server tools.
+- Tree-sitter with 14 language grammars.
+- Prettier and Emmet integration.
+- Lighthouse integration.
+- HTTP/3 and QUIC diagnostics.
+- JavaScript plugins and signed plugin updates.
+- Offline website archives.
+- Encrypted backup and restore.
+- Optional Shizuku integration.
+- English and Russian localization.
 
 > [!NOTE]
-> CDP requires a compatible debugging target. Full device testing is not confirmed.
+> WebInspector is an independent application. Full compatibility with desktop Chrome DevTools and Postman is not guaranteed.
+
+## Русский
+
+WebInspector — приложение с открытым исходным кодом для веб-отладки, тестирования API и разработки на Android.
+
+### Возможности
+
+- Нативный интерфейс Kotlin и Jetpack Compose.
+- Компоненты и анимации Material 3 Expressive.
+- Интеграция Chrome DevTools Protocol.
+- Анализ сети и HTTP-запросы.
+- Импорт, экспорт и повторное выполнение HAR.
+- Коллекции Postman и выполнение скриптов.
+- Редактор JavaScript и TypeScript.
+- Многофайловые инструменты LSP.
+- Tree-sitter с 14 языковыми грамматиками.
+- Интеграция Prettier и Emmet.
+- Интеграция Lighthouse.
+- Диагностика HTTP/3 и QUIC.
+- JavaScript-плагины и подписанные обновления.
+- Офлайн-архивирование сайтов.
+- Зашифрованное резервное копирование.
+- Опциональная интеграция Shizuku.
+- Русский и английский языки.
+
+## Compatibility / Совместимость
+
+| Component | Requirement |
+| --- | --- |
+| Android | 8.0+ |
+| Root | Not required |
+| Shizuku | Optional |
+| Interface | Material 3 Expressive |
+| License | MIT |
+
+> [!IMPORTANT]
+> CDP requires a compatible debugging target. Some integrations require additional permissions.
 >
-> CDP требует совместимую цель отладки. Полное тестирование на устройстве не подтверждено.
+> Для CDP необходима совместимая цель отладки. Некоторые функции требуют дополнительных разрешений.
+
+## Download / Скачать
+
+[Latest release / Последний релиз](https://github.com/uuoxz/Weblnspector/releases/latest)
+
+> [!NOTE]
+> The current APK is debug-signed.
+>
+> Текущий APK подписан отладочным ключом.
+
+## Documentation / Документация
+
+<details>
+<summary>DevTools and API Studio</summary>
+
+- Chrome DevTools Protocol
+- Network inspection
+- HTTP requests
+- HAR archives
+- Postman collections
+- Lighthouse integration
+
+</details>
+
+<details>
+<summary>Code Studio</summary>
+
+- JavaScript and TypeScript
+- Language server tools
+- Tree-sitter
+- Prettier
+- Emmet
+
+</details>
+
+<details>
+<summary>Plugin API</summary>
+
+[Plugin API documentation](plugin-store/PLUGIN-API.md)
+
+</details>
+
+<details>
+<summary>Build from source / Сборка</summary>
+
+[Build instructions](BUILDING.md)
+
+Termux:
+
+    bash build-termux.sh debug
+
+</details>
+
+<details>
+<summary>Development and testing / Разработка</summary>
+
+    bash smoke-all.sh
+
+[Technical notes](STABLE-RELEASE-CANDIDATE.md)
+
+</details>
+
+## Credits
+
+Maintained by [uuoxz](https://github.com/uuoxz).
+
+Third-party projects:
+
+- [Tree-sitter](https://github.com/tree-sitter/tree-sitter)
+- [Prettier](https://github.com/prettier/prettier)
+- [Emmet](https://github.com/emmetio/emmet)
+- [Postman Runtime](https://github.com/postmanlabs/postman-runtime)
+- [Lighthouse](https://github.com/GoogleChrome/lighthouse)
+- [Javet](https://github.com/caoccao/Javet)
+
+## License
+
+[MIT License](LICENSE) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/uuoxz/Weblnspector/issues)
